@@ -1,0 +1,22 @@
+0 verbose cli D:\nodejs\node.exe D:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.17.0
+2 info using node@v24.19.0
+3 silly config load:file:D:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\北大\大三上\概统\lab\mahjong-ai\.npmrc
+5 silly config load:file:C:\Users\魏少卿\.npmrc
+6 silly config load:file:D:\nodejs\node_global\etc\npmrc
+7 verbose title npm audit
+8 verbose argv "audit" "--omit" "dev" "--cache" "D:\\北大\\大三上\\概统\\lab\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\北大\大三上\概统\lab\.npm-cache\_logs\2026-11-23T15_32_31_060Z-
+10 verbose logfile D:\北大\大三上\概统\lab\.npm-cache\_logs\2026-11-23T15_32_31_060Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly audit bulk request { '@kobalab/majiang-core': [ '1.3.4' ] }
+14 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 4798ms
+15 silly audit report {}
+16 verbose cwd D:\北大\大三上\概统\lab\mahjong-ai
+17 verbose os Windows_NT 10.0.22631
+18 verbose node v24.19.0
+19 verbose npm  v11.17.0
+20 verbose exit 0
+21 info ok
