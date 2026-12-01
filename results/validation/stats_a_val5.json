@@ -1,0 +1,485 @@
+{
+ "schema_version": 2,
+ "games": 5,
+ "kyoku": 51,
+ "hule": 38,
+ "tsumo": 14,
+ "ron": 24,
+ "hule_kyoku": 38,
+ "pingju": 13,
+ "nagashi": 0,
+ "pingju_detail": {
+  "荒牌平局": 12,
+  "九種九牌": 1
+ },
+ "double_ron_kyoku": 0,
+ "riichi": 48,
+ "riichi_hule": 25,
+ "fulou_events": 69,
+ "chi_events": 31,
+ "fangchong": 24,
+ "fulou_player_kyoku": 51,
+ "gang_events": 3,
+ "menzen_hule": 25,
+ "yakuman_hule": 0,
+ "yakuman_units": 0,
+ "kazoe_yakuman": 0,
+ "rates": {
+  "hule_per_kyoku": 0.7450980392156863,
+  "hule_kyoku_ratio": 0.7450980392156863,
+  "hule_rate_player": 0.18627450980392157,
+  "fangchong_rate_player": 0.11764705882352941,
+  "pingju_per_kyoku": 0.2549019607843137,
+  "riichi_per_kyoku": 0.9411764705882353,
+  "riichi_rate_player": 0.23529411764705882,
+  "fulou_rate": 0.25,
+  "tsumo_ratio": 0.3684210526315789,
+  "menzen_ratio": 0.6578947368421053,
+  "pinfu_given_menzen": 0.32,
+  "riichi_hule_ratio": 0.6578947368421053,
+  "mangan_plus_ratio": 0.2894736842105263
+ },
+ "avg": {
+  "han_non_yakuman": 3.8421052631578947,
+  "fu_non_yakuman": 31.18421052631579,
+  "defen_per_hule": 7078.9473684210525,
+  "kyoku_per_game": 10.2
+ },
+ "tiers": {
+  "倍満": 2,
+  "未満": 27,
+  "満貫": 5,
+  "跳満": 4
+ },
+ "yaku": [
+  {
+   "name": "立直",
+   "zh": "立直",
+   "count": 25,
+   "rate": 0.6578947368421053,
+   "ci95": [
+    0.4864732448393358,
+    0.8036709070509503
+   ],
+   "tenhou_ref": 0.42193939999999996,
+   "phoenix_ref": 0.4088658,
+   "mleague_ref": 0.5260537670096249
+  },
+  {
+   "name": "門前清自摸和",
+   "zh": "门前清自摸和",
+   "count": 10,
+   "rate": 0.2631578947368421,
+   "ci95": [
+    0.13403372302497368,
+    0.43100824370224605
+   ],
+   "tenhou_ref": 0.18905049999999998,
+   "phoenix_ref": 0.24633310000000003,
+   "mleague_ref": 0.31364088947892466
+  },
+  {
+   "name": "一発",
+   "zh": "一发",
+   "count": 8,
+   "rate": 0.21052631578947367,
+   "ci95": [
+    0.09554111545625793,
+    0.3731882836016396
+   ],
+   "tenhou_ref": 0.09154920000000001,
+   "phoenix_ref": 0.0778298,
+   "mleague_ref": 0.10653833388649186
+  },
+  {
+   "name": "平和",
+   "zh": "平和",
+   "count": 8,
+   "rate": 0.21052631578947367,
+   "ci95": [
+    0.09554111545625793,
+    0.3731882836016396
+   ],
+   "tenhou_ref": 0.20526789999999998,
+   "phoenix_ref": 0.2016395,
+   "mleague_ref": 0.22502489213408564
+  },
+  {
+   "name": "断幺九",
+   "zh": "断幺九",
+   "count": 6,
+   "rate": 0.15789473684210525,
+   "ci95": [
+    0.060229727917307414,
+    0.312533608291909
+   ],
+   "tenhou_ref": 0.2309281,
+   "phoenix_ref": 0.2202331,
+   "mleague_ref": 0.2140723531364089
+  },
+  {
+   "name": "翻牌 發",
+   "zh": "役牌发",
+   "count": 4,
+   "rate": 0.10526315789473684,
+   "ci95": [
+    0.029434517445865723,
+    0.24804937921702278
+   ],
+   "tenhou_ref": 0.0773722,
+   "phoenix_ref": 0.07761860000000001,
+   "mleague_ref": 0.06969797543976104
+  },
+  {
+   "name": "三色同順",
+   "zh": "三色同顺",
+   "count": 3,
+   "rate": 0.07894736842105263,
+   "ci95": [
+    0.016586475864352,
+    0.2137732911806182
+   ],
+   "tenhou_ref": 0.0364885,
+   "phoenix_ref": 0.0377726,
+   "mleague_ref": 0.04181878526385662
+  },
+  {
+   "name": "一盃口",
+   "zh": "一杯口",
+   "count": 3,
+   "rate": 0.07894736842105263,
+   "ci95": [
+    0.016586475864352,
+    0.2137732911806182
+   ],
+   "tenhou_ref": 0.0429399,
+   "phoenix_ref": 0.0388285,
+   "mleague_ref": 0.043146365748423496
+  },
+  {
+   "name": "場風 南",
+   "zh": "场风南",
+   "count": 3,
+   "rate": 0.07894736842105263,
+   "ci95": [
+    0.016586475864352,
+    0.2137732911806182
+   ],
+   "tenhou_ref": 0.0345669,
+   "phoenix_ref": 0.0360256,
+   "mleague_ref": null
+  },
+  {
+   "name": "七対子",
+   "zh": "七对子",
+   "count": 3,
+   "rate": 0.07894736842105263,
+   "ci95": [
+    0.016586475864352,
+    0.2137732911806182
+   ],
+   "tenhou_ref": 0.024415399999999997,
+   "phoenix_ref": 0.030074100000000003,
+   "mleague_ref": 0.03385330235645536
+  },
+  {
+   "name": "嶺上開花",
+   "zh": "岭上开花",
+   "count": 1,
+   "rate": 0.02631578947368421,
+   "ci95": [
+    0.000666036204237893,
+    0.1380990297924201
+   ],
+   "tenhou_ref": 0.0026939000000000004,
+   "phoenix_ref": 0.0025822,
+   "mleague_ref": 0.001659475605708596
+  },
+  {
+   "name": "自風 東",
+   "zh": "自风东",
+   "count": 1,
+   "rate": 0.02631578947368421,
+   "ci95": [
+    0.000666036204237893,
+    0.1380990297924201
+   ],
+   "tenhou_ref": 0.0263603,
+   "phoenix_ref": 0.024929,
+   "mleague_ref": null
+  },
+  {
+   "name": "翻牌 白",
+   "zh": "役牌白",
+   "count": 1,
+   "rate": 0.02631578947368421,
+   "ci95": [
+    0.000666036204237893,
+    0.1380990297924201
+   ],
+   "tenhou_ref": 0.07755580000000001,
+   "phoenix_ref": 0.0779546,
+   "mleague_ref": 0.06306007301692665
+  },
+  {
+   "name": "自風 南",
+   "zh": "自风南",
+   "count": 1,
+   "rate": 0.02631578947368421,
+   "ci95": [
+    0.000666036204237893,
+    0.1380990297924201
+   ],
+   "tenhou_ref": 0.0213041,
+   "phoenix_ref": 0.0219244,
+   "mleague_ref": null
+  },
+  {
+   "name": "純全帯幺九",
+   "zh": "纯全带幺九",
+   "count": 1,
+   "rate": 0.02631578947368421,
+   "ci95": [
+    0.000666036204237893,
+    0.1380990297924201
+   ],
+   "tenhou_ref": 0.0032324999999999997,
+   "phoenix_ref": 0.0028221,
+   "mleague_ref": 0.001659475605708596
+  },
+  {
+   "name": "天和",
+   "zh": "天和",
+   "count": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0925127614158783
+   ],
+   "tenhou_ref": 3.7e-06,
+   "phoenix_ref": null,
+   "mleague_ref": null
+  },
+  {
+   "name": "地和",
+   "zh": "地和",
+   "count": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0925127614158783
+   ],
+   "tenhou_ref": 2.4e-06,
+   "phoenix_ref": 9.6e-06,
+   "mleague_ref": null
+  },
+  {
+   "name": "四暗刻",
+   "zh": "四暗刻",
+   "count": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0925127614158783
+   ],
+   "tenhou_ref": 0.00035860000000000004,
+   "phoenix_ref": 0.0003264,
+   "mleague_ref": 0.0009956853634251576
+  },
+  {
+   "name": "四暗刻単騎",
+   "zh": "四暗刻单骑",
+   "count": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0925127614158783
+   ],
+   "tenhou_ref": 5.26e-05,
+   "phoenix_ref": 4.7999999999999994e-05,
+   "mleague_ref": null
+  },
+  {
+   "name": "国士無双",
+   "zh": "国士无双",
+   "count": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0925127614158783
+   ],
+   "tenhou_ref": 0.000284,
+   "phoenix_ref": 0.0001632,
+   "mleague_ref": null
+  },
+  {
+   "name": "国士無双十三面",
+   "zh": "国士无双十三面",
+   "count": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0925127614158783
+   ],
+   "tenhou_ref": 4.9e-06,
+   "phoenix_ref": null,
+   "mleague_ref": null
+  }
+ ],
+ "ci95_game": {
+  "hule_rate_player": [
+   0.17272727272727273,
+   0.2
+  ],
+  "fangchong_rate_player": [
+   0.08333333333333333,
+   0.15306122448979592
+  ],
+  "defen_per_hule": [
+   5697.222222222223,
+   8322.5
+  ]
+ },
+ "per_game": [
+  {
+   "kyoku": 12,
+   "hule": 8,
+   "tsumo": 5,
+   "fangchong": 3,
+   "sum_defen": 46700,
+   "riichi": 8,
+   "fulou_players": 14,
+   "chi": 10,
+   "menzen_hule": 4,
+   "liuju": 4,
+   "hule_kyoku": 8,
+   "menzen_pinfu": 2,
+   "yaku": {
+    "立直": 4,
+    "一発": 1,
+    "門前清自摸和": 3,
+    "断幺九": 3,
+    "三色同順": 1,
+    "平和": 2,
+    "一盃口": 1,
+    "嶺上開花": 1,
+    "自風 東": 1,
+    "場風 南": 1
+   },
+   "baopai0": "s1",
+   "opening_id": "7303018b1d4e811b5ba9755b936bcf2bc40b4de7e4429ded097c69046a21cc09",
+   "player_kyoku": 48
+  },
+  {
+   "kyoku": 9,
+   "hule": 7,
+   "tsumo": 3,
+   "fangchong": 4,
+   "sum_defen": 59200,
+   "riichi": 10,
+   "fulou_players": 7,
+   "chi": 4,
+   "menzen_hule": 5,
+   "liuju": 2,
+   "hule_kyoku": 7,
+   "menzen_pinfu": 2,
+   "yaku": {
+    "立直": 5,
+    "門前清自摸和": 3,
+    "平和": 2,
+    "断幺九": 2,
+    "一盃口": 1,
+    "一発": 2,
+    "七対子": 2,
+    "翻牌 發": 1
+   },
+   "baopai0": "z1",
+   "opening_id": "9f663e83e33870f67b0ce3c2e43c8eafbd401496afda765740082a61aa3792ce",
+   "player_kyoku": 36
+  },
+  {
+   "kyoku": 10,
+   "hule": 7,
+   "tsumo": 3,
+   "fangchong": 4,
+   "sum_defen": 34800,
+   "riichi": 4,
+   "fulou_players": 9,
+   "chi": 5,
+   "menzen_hule": 2,
+   "liuju": 3,
+   "hule_kyoku": 7,
+   "menzen_pinfu": 0,
+   "yaku": {
+    "立直": 2,
+    "門前清自摸和": 1,
+    "翻牌 發": 1,
+    "翻牌 白": 1,
+    "断幺九": 1,
+    "一発": 1,
+    "場風 南": 2,
+    "三色同順": 1,
+    "自風 南": 1
+   },
+   "baopai0": "s8",
+   "opening_id": "124c569d7384e32cb027da816afab691dff5192aa06459619358fd9251b820f6",
+   "player_kyoku": 40
+  },
+  {
+   "kyoku": 8,
+   "hule": 6,
+   "tsumo": 1,
+   "fangchong": 5,
+   "sum_defen": 42100,
+   "riichi": 9,
+   "fulou_players": 9,
+   "chi": 9,
+   "menzen_hule": 5,
+   "liuju": 2,
+   "hule_kyoku": 6,
+   "menzen_pinfu": 3,
+   "yaku": {
+    "立直": 5,
+    "一発": 1,
+    "平和": 3,
+    "翻牌 發": 1,
+    "三色同順": 1,
+    "純全帯幺九": 1,
+    "門前清自摸和": 1
+   },
+   "baopai0": "p9",
+   "opening_id": "88a90cb7bdc000103299775511a1bfb75bc9015f46792a7b41cb5c7a860ac8aa",
+   "player_kyoku": 32
+  },
+  {
+   "kyoku": 12,
+   "hule": 10,
+   "tsumo": 2,
+   "fangchong": 8,
+   "sum_defen": 86200,
+   "riichi": 17,
+   "fulou_players": 12,
+   "chi": 3,
+   "menzen_hule": 9,
+   "liuju": 2,
+   "hule_kyoku": 10,
+   "menzen_pinfu": 1,
+   "yaku": {
+    "翻牌 發": 1,
+    "立直": 9,
+    "一発": 3,
+    "門前清自摸和": 2,
+    "平和": 1,
+    "一盃口": 1,
+    "七対子": 1
+   },
+   "baopai0": "p1",
+   "opening_id": "92011dbe2e866839519c209cfbe31044c6b20adc7a8099473f89f6532b5488be",
+   "player_kyoku": 48
+  }
+ ],
+ "source_files": [
+  "data/validation/paipu_val.json"
+ ],
+ "source_selection": "first 5"
+}

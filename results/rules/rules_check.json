@@ -1,0 +1,143 @@
+{
+  "purpose": "天凤四麻东南喰赤规则校核。两组历史牌谱保留，修订规则单场另存。",
+  "sources": [
+    "https://tenhou.net/man/",
+    "https://blog.kobalab.net/entry/2021/05/01/091041"
+  ],
+  "versions": {
+    "majiang_ai": "1.3.0",
+    "majiang_core": "1.3.4"
+  },
+  "rule_files": {
+    "original": {
+      "path": "config/rule_original.json",
+      "sha256": "50a8d0e1148c856bf4fbb6c3c72c61a3e2daedc5ca3a3b213a23c4b8d4a3894f"
+    },
+    "updated": {
+      "path": "config/rule_tenhou.json",
+      "sha256": "315d58112c4ba45ac5c06a79275fe926dc7d2a31cfb1b19e243707afb28d847d"
+    }
+  },
+  "settings": [
+    {
+      "parameter": "順位点",
+      "old": [
+        "30.0",
+        "10.0",
+        "-10.0",
+        "-30.0"
+      ],
+      "updated": [
+        "20.0",
+        "10.0",
+        "-10.0",
+        "-20.0"
+      ]
+    },
+    {
+      "parameter": "ノーテン宣言あり",
+      "old": true,
+      "updated": false
+    },
+    {
+      "parameter": "延長戦方式",
+      "old": 1,
+      "updated": 2
+    }
+  ],
+  "checks": [
+    "按牌谱还原各局终局的实点（发放终局供托前）、庄家是否连庄以及中途流局标志，并以新旧配置逐局调用本地 Game.last，同时追踪各自最大局序。核验旧配置结束判定与全部原牌谱一致，并记录新配置提早或推迟结束的分支。",
+    "逐人重建荒牌流局听牌，用引擎向听数和有效听牌种数与实际亮牌比对。按原始順位点复算每半庄四人终局成绩。"
+  ],
+  "archived_logs": {
+    "A": {
+      "hanchan": 1000,
+      "kyoku": 10440,
+      "west_hanchan": 32,
+      "west_kyoku": 70,
+      "old_stop_discrepancies": 0,
+      "old_final_score_discrepancies": 0,
+      "old_uma_discrepancies": 0,
+      "new_stops_earlier": [],
+      "new_stops_later": [
+        {
+          "wall_index_0based": 749,
+          "kyoku_index_0based": 14
+        }
+      ],
+      "exhaustive_draw_kyoku": 1496,
+      "exhaustive_draw_hands": 5984,
+      "tenpai_reveal_discrepancies": 0,
+      "consecutive_kan_events": 8,
+      "open_kan_followed_by_added_kan": 3,
+      "responsibility_yakuman": 0,
+      "compound_responsibility_yakuman": 0
+    },
+    "B": {
+      "hanchan": 1000,
+      "kyoku": 10454,
+      "west_hanchan": 25,
+      "west_kyoku": 45,
+      "old_stop_discrepancies": 0,
+      "old_final_score_discrepancies": 0,
+      "old_uma_discrepancies": 0,
+      "new_stops_earlier": [],
+      "new_stops_later": [],
+      "exhaustive_draw_kyoku": 1553,
+      "exhaustive_draw_hands": 6212,
+      "tenpai_reveal_discrepancies": 0,
+      "consecutive_kan_events": 8,
+      "open_kan_followed_by_added_kan": 3,
+      "responsibility_yakuman": 0,
+      "compound_responsibility_yakuman": 0
+    }
+  },
+  "replayed_hanchan": {
+    "path": "results/rules/rulecheck_a_0749.json",
+    "sha256": "fcbabfc650ceefca211607982405b2864e2799c2f02d96db715d86c4835d5cf7",
+    "wall_index_0based": 749,
+    "old_rounds": 15,
+    "updated_rounds": 16,
+    "old_kyoku_identical": true,
+    "additional_kyoku": "西二局1本场",
+    "win": [
+      {
+        "name": "立直",
+        "fanshu": 1
+      },
+      {
+        "name": "三暗刻",
+        "fanshu": 2
+      },
+      {
+        "name": "ドラ",
+        "fanshu": 1
+      },
+      {
+        "name": "赤ドラ",
+        "fanshu": 1
+      }
+    ],
+    "old_rank": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "new_rank": [
+      2,
+      4,
+      3,
+      1
+    ]
+  },
+  "interpretation": [
+    "順位点修订作用于终局成绩（相同原始分数时第一名减10、第四名加10），既有A/B策略未读该参数。",
+    "逐局核验与单场重放支持三项配置修订仅令A在已有样本追加1小局、1和牌，B的局数与和牌数均不变。该推论限定于本地引擎、既定策略和既有牌山。"
+  ],
+  "engine_limits": [
+    "本地开杠后翻杠宝牌的时序与天凤在连续杠的个别情况可能有别。记录的是潜在触发序列，未以天凤裁定器复演每一例，无从仅凭计数确定频率变化。",
+    "复合役满包牌计算存在引擎差异。这两批牌谱均未发现带包牌标记的役满。",
+    "本次验证覆盖三项规则配置和指定引擎差异，并非对天凤服务端全部动作或裁定的一致性认证。"
+  ]
+}

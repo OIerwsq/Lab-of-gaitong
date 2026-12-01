@@ -1,0 +1,18 @@
+{
+  "n": 20000000,
+  "seed": 42,
+  "hits": {
+    "standard": 54,
+    "chiitoi": 8,
+    "kokushi": 0
+  },
+  "total_hits": 62,
+  "p_hat": 3.1e-06,
+  "ci95_low": 2.3767529424450146e-06,
+  "ci95_high": 3.974058359077963e-06,
+  "theory_p": 3.025448319456385e-06,
+  "theory_expected_hits": 60.5089663891277,
+  "theory_in_ci": true,
+  "elapsed_sec": 242.2525757998228,
+  "time": "2026-11-23T19:30:25"
+}

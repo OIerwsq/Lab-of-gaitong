@@ -1,0 +1,99 @@
+{
+  "time": "2026-11-28T22:19:57.5820661+08:00",
+  "arm": "b",
+  "wall_mode": "corrected",
+  "count": 1000,
+  "reference_a": "results/selfplay/rinshan_corrected_2026-11-28/launch_a.json",
+  "reference_a_stats": "results/selfplay/rinshan_corrected_2026-11-28/stats_a_corrected.json",
+  "wall": "data/walls/shan_1000.json.gz",
+  "wall_sha256": "827E0D2093F8274203FFA4515FCCC76747BC11E631A7D7244E3FAAA495A15CCE",
+  "rule": "config/rule_tenhou.json",
+  "rule_sha256": "315D58112C4BA45AC5C06A79275FE926DC7D2A31CFB1B19E243707AFB28D847D",
+  "runner": "scripts/run_ab.js",
+  "runner_sha256": "8BDF32BAF2E6E68224A976B159C920A9FFA798D4F728169C7483A30CF48E5DF2",
+  "strategy": "scripts/player_tight.js",
+  "strategy_sha256": "95005F3640D16C649D6F875EBDA7B7936BD75141D972A571029A4B2E38E90B3A",
+  "node": "v24.19.0",
+  "workers": [
+    {
+      "shard": "b_00",
+      "start_index": 0,
+      "end_index": 124,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_00.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_00.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_00.err.log",
+      "pid": 13220
+    },
+    {
+      "shard": "b_01",
+      "start_index": 125,
+      "end_index": 249,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_01.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_01.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_01.err.log",
+      "pid": 30652
+    },
+    {
+      "shard": "b_02",
+      "start_index": 250,
+      "end_index": 374,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_02.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_02.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_02.err.log",
+      "pid": 2212
+    },
+    {
+      "shard": "b_03",
+      "start_index": 375,
+      "end_index": 499,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_03.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_03.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_03.err.log",
+      "pid": 21040
+    },
+    {
+      "shard": "b_04",
+      "start_index": 500,
+      "end_index": 624,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_04.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_04.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_04.err.log",
+      "pid": 14332
+    },
+    {
+      "shard": "b_05",
+      "start_index": 625,
+      "end_index": 749,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_05.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_05.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_05.err.log",
+      "pid": 4316
+    },
+    {
+      "shard": "b_06",
+      "start_index": 750,
+      "end_index": 874,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_06.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_06.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_06.err.log",
+      "pid": 24600
+    },
+    {
+      "shard": "b_07",
+      "start_index": 875,
+      "end_index": 999,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/b/b_07.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/b/b_07.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/b/b_07.err.log",
+      "pid": 11768
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "time": "2026-11-28T20:11:26.7373321+08:00",
+  "arm": "a",
+  "wall_mode": "corrected",
+  "count": 1000,
+  "wall": "data/walls/shan_1000.json.gz",
+  "wall_sha256": "827E0D2093F8274203FFA4515FCCC76747BC11E631A7D7244E3FAAA495A15CCE",
+  "rule": "config/rule_tenhou.json",
+  "rule_sha256": "315D58112C4BA45AC5C06A79275FE926DC7D2A31CFB1B19E243707AFB28D847D",
+  "runner": "scripts/run_ab.js",
+  "runner_sha256": "8BDF32BAF2E6E68224A976B159C920A9FFA798D4F728169C7483A30CF48E5DF2",
+  "node": "v24.19.0",
+  "workers": [
+    {
+      "pid": 338036,
+      "start_index": 0,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_00.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_00.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_00.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 0 -o results/selfplay/rinshan_corrected_2026-11-28/a_00.json"
+    },
+    {
+      "pid": 290088,
+      "start_index": 125,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_01.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_01.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_01.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 125 -o results/selfplay/rinshan_corrected_2026-11-28/a_01.json"
+    },
+    {
+      "pid": 340744,
+      "start_index": 250,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_02.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_02.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_02.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 250 -o results/selfplay/rinshan_corrected_2026-11-28/a_02.json"
+    },
+    {
+      "pid": 349900,
+      "start_index": 375,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_03.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_03.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_03.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 375 -o results/selfplay/rinshan_corrected_2026-11-28/a_03.json"
+    },
+    {
+      "pid": 338068,
+      "start_index": 500,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_04.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_04.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_04.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 500 -o results/selfplay/rinshan_corrected_2026-11-28/a_04.json"
+    },
+    {
+      "pid": 289880,
+      "start_index": 625,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_05.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_05.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_05.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 625 -o results/selfplay/rinshan_corrected_2026-11-28/a_05.json"
+    },
+    {
+      "pid": 336756,
+      "start_index": 750,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_06.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_06.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_06.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 750 -o results/selfplay/rinshan_corrected_2026-11-28/a_06.json"
+    },
+    {
+      "pid": 319016,
+      "start_index": 875,
+      "games": 125,
+      "output": "results/selfplay/rinshan_corrected_2026-11-28/a_07.json",
+      "stdout": "results/selfplay/rinshan_corrected_2026-11-28/a_07.log",
+      "stderr": "results/selfplay/rinshan_corrected_2026-11-28/a_07.err.log",
+      "arguments": "scripts/run_ab.js --arm a --wall-mode corrected -i data/walls/shan_1000.json.gz -r config/rule_tenhou.json -t 125 -s 875 -o results/selfplay/rinshan_corrected_2026-11-28/a_07.json"
+    }
+  ]
+}

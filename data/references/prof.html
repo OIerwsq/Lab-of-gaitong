@@ -1,0 +1,142 @@
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="Keywords" content="ゲーム,麻雀,オンライン,フラッシュ,雀荘">
+	<title>オンライン対戦麻雀 天鳳 / ランキング</title>
+	<link rel="stylesheet" type="text/css" href="/style.css">
+	<link rel="stylesheet" type="text/css" href="/lib/ranking.css">
+	<style type="text/css"><!--A:link{color:blue;}A:visited{color:blue;}A:hover{color:red;}--></style>
+	<script type="text/javascript" src="/lib/cookie.js"></script>
+	<script type="text/javascript" src="/lib/ranking.js"></script>
+</head><body><center>
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+	<script type="text/javascript" src="/ad1.js"></script>
+	<script type="text/javascript" src="/ad2.js"></script>
+	<script type="text/javascript" src="/navi.js"></script>
+	<script type="text/javascript" src="navi.js"></script>
+
+	<br>
+	<table width=728 cellpadding=0 cellspacing=0 class=s >
+	<tr><td valign=top ><img src="/img/f0tl.gif"/></td><td rowspan=2 valign=top ><img src="/img/f0tc.gif"/><br>
+	<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+<table width=100% cellpadding=0 cellspacing=0 class="tbt">
+<tr><td align="left"><big><b><font color="#AA0000">■</font> 役統計</font></b></big></td>
+<td align="right">Updated <span id="updated">--</span></td></tr></table>
+
+	<center>
+	<form name=f>
+	<input type=radio name=c0 onclick="sw();" value=0  checked>一般
+	<input type=radio name=c0 onclick="sw();" value=128>上級
+	<input type=radio name=c0 onclick="sw();" value=32 >特上
+	<input type=radio name=c0 onclick="sw();" value=160>鳳凰
+	<br>
+	<input type=radio name=c1 onclick="sw();" value=1 checked>東喰赤
+	<input type=radio name=c1 onclick="sw();" value=3 >東喰
+	<input type=radio name=c1 onclick="sw();" value=7 >東
+	<input type=radio name=c1 onclick="sw();" value=9 >南喰赤
+	<input type=radio name=c1 onclick="sw();" value=11>南喰
+	<input type=radio name=c1 onclick="sw();" value=15>南
+	<input type=radio name=c1 onclick="sw();" value=17>三東喰赤
+	<input type=radio name=c1 onclick="sw();" value=25>三南喰赤
+	<br>
+	[ 全ルールの役満
+	<a href="javascript:load( 0);">４人打ち</a>
+	<a href="javascript:load(16);">３人打ち</a> ]
+	</form>
+
+	[ <span id="title">--</span> ] / 和了数 <span id="total">--</span><br><br>
+	<div id="workarea"></div>
+	<br>
+	</center>
+
+	※統計情報は毎月リセットされます<br>
+
+	<script type="text/javascript" src="/lib/yaku.js"></script>
+	<script type="text/javascript"><!--
+function pll(hh,aa){
+	var s='<table cellpadding=0 cellspacing=0 id=ranking><tr class=th0>';
+	var i=0;
+	for(;i<hh.length;++i){
+		if (hh[i][0].length){
+			s+='<td><a href="'+hh[i][0]+'">'+hh[i][1]+'</a></td>';
+		}else{
+			s+='<td>'+hh[i][1]+'</td>';
+		}
+	}
+	s+='</tr>';
+	for(i=0;i<aa.length;++i) s+='<tr><td class=l>'+aa[i].join('</td><td>')+'</td></tr>';
+	s+='</table>';
+	return s;
+}
+
+
+var prof={};
+var updated="";
+var total={};
+var title={
+	0 :"役満 / ４人打ち",
+	16:"役満 / ３人打ち",
+	1 :"東喰赤",3 :"東喰－",5 :"東－赤",7 :"東－－",
+	9 :"南喰赤",11:"南喰－",13:"南－赤",15:"南－－"
+};
+var hh=[
+	["","役"],
+	["javascript:sl(1);","割合%"],
+	["javascript:sl(2);","飜"],
+	["javascript:sl(3);","複合飜"],
+	["javascript:sl(4);","%*飜"],
+	["javascript:sl(5);","%*複"]
+];
+var icol=0;
+var iicol=1;
+var ab=0;
+var nt=1;
+function fab(a,b){return a[icol]==b[icol]?b[iicol]-a[iicol]:a[icol]-b[icol];}
+function fba(a,b){return a[icol]==b[icol]?b[iicol]-a[iicol]:b[icol]-a[icol];}
+function ei(n,s){document.getElementById(n).innerHTML=s;}
+function sl(i){
+	ab=(icol!=i?0:!ab);
+	icol=i;
+	prof[nt].sort(ab?fab:fba);
+	ei('workarea',pll(hh,prof[nt]));
+}
+function GT_TAKU(w){return ( (w&0x0020)>>4 | (w&0x0080)>>7 );} // 0=一般 1=上級 2=特上 3=鳳凰
+function load(n){
+	// clear
+	icol=0;
+	nt=n;
+	ei('updated' ,updated);
+	var t;
+	if (nt==0 || nt==16){
+		t=title[nt];
+	}else{
+		t="般上特鳳凰".substr(GT_TAKU(nt),1)+title[nt&0x0F];
+		if (nt&0x10) t="三"+t;
+	}
+	if (n==-2) t="対戦数一覧";
+	ei('title',t);
+	if (prof[nt]){
+		sl(1);
+		ei('total' ,total[nt]);
+	}else{
+		ei('total' ,"--");
+		ei('workarea','<br><br><br>no data');
+	}
+}
+
+function sw(){
+	var c0=0, c1=0, i, f=document.f;
+	for(i=0;i<f.c0.length;++i) if (f.c0[i].checked) c0=parseInt(f.c0[i].value);
+	for(i=0;i<f.c1.length;++i) if (f.c1[i].checked) c1=parseInt(f.c1[i].value);
+	load(c0|c1);
+}
+//--></script>
+	<script type="text/javascript" src="prof.js"></script>
+	<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+	</td><td valign=top ><img src="/img/f0tr.gif"/></td></tr><tr><td valign=bottom ><img src="/img/f0bl.gif"/></td>
+	<td valign=bottom ><img src="/img/f0br.gif"/></td></tr><tr><td valign=bottom colspan=3 ><img src="/img/f0b.gif"/></td></tr></table>
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+	<br>
+	<div class=w>&copy; C-EGG</div>
+	<br>
+
+</center></body></html>

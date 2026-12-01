@@ -1,0 +1,3904 @@
+{
+ "source": "https://tenhou.net/sc/prof.html",
+ "updated": "2026/11/24 09:07",
+ "tables": {
+  "1": {
+   "label": "一般東喰赤",
+   "total_hule": 605022,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 17.82844,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.36
+    },
+    "立直": {
+     "pct": 41.76162,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.91
+    },
+    "一発": {
+     "pct": 9.13702,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.71
+    },
+    "槍槓": {
+     "pct": 0.05256,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.9
+    },
+    "嶺上開花": {
+     "pct": 0.28214,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.49
+    },
+    "海底摸月": {
+     "pct": 0.32495,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.72
+    },
+    "河底撈魚": {
+     "pct": 0.55221,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.02
+    },
+    "平和": {
+     "pct": 19.99795,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.05
+    },
+    "断幺九": {
+     "pct": 23.30924,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.34
+    },
+    "一盃口": {
+     "pct": 4.27984,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.34
+    },
+    "自風 東": {
+     "pct": 2.77626,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.76
+    },
+    "自風 南": {
+     "pct": 1.98968,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.07
+    },
+    "自風 西": {
+     "pct": 1.75647,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.05
+    },
+    "自風 北": {
+     "pct": 1.69878,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.02
+    },
+    "場風 東": {
+     "pct": 8.17937,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.3
+    },
+    "場風 南": {
+     "pct": 0.16264,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.11
+    },
+    "役牌 白": {
+     "pct": 7.94665,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.04
+    },
+    "役牌 發": {
+     "pct": 7.9293,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.04
+    },
+    "役牌 中": {
+     "pct": 7.93624,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.03
+    },
+    "両立直": {
+     "pct": 0.16793,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.37
+    },
+    "七対子": {
+     "pct": 2.29182,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.59
+    },
+    "混全帯幺九": {
+     "pct": 1.02525,
+     "avg_han": 1.13,
+     "avg_fukugo_han": 3.37
+    },
+    "一気通貫": {
+     "pct": 1.66093,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 4.15
+    },
+    "三色同順": {
+     "pct": 3.51805,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 4.14
+    },
+    "三色同刻": {
+     "pct": 0.03901,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.98
+    },
+    "三槓子": {
+     "pct": 0.00545,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.45
+    },
+    "対々和": {
+     "pct": 3.00039,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.57
+    },
+    "三暗刻": {
+     "pct": 0.65089,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.87
+    },
+    "小三元": {
+     "pct": 0.13537,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.35
+    },
+    "混老頭": {
+     "pct": 0.06066,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.99
+    },
+    "二盃口": {
+     "pct": 0.04116,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.38
+    },
+    "純全帯幺九": {
+     "pct": 0.32809,
+     "avg_han": 2.29,
+     "avg_fukugo_han": 3.82
+    },
+    "混一色": {
+     "pct": 6.33018,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 4.32
+    },
+    "清一色": {
+     "pct": 0.86774,
+     "avg_han": 5.12,
+     "avg_fukugo_han": 6.26
+    },
+    "天和": {
+     "pct": 0.0005,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00066,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.03124,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.03273,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.00463,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.00347,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 17.33
+    },
+    "緑一色": {
+     "pct": 0.00066,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00083,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.00033,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.02248,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00066,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00066,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00909,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.65
+    },
+    "ドラ": {
+     "pct": 39.03015,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 4.09
+    },
+    "裏ドラ": {
+     "pct": 13.64033,
+     "avg_han": 1.34,
+     "avg_fukugo_han": 4.81
+    },
+    "赤ドラ": {
+     "pct": 42.65085,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.85
+    }
+   }
+  },
+  "15": {
+   "label": "一般南",
+   "total_hule": 15624,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 21.28136,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.82
+    },
+    "立直": {
+     "pct": 46.12135,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.43
+    },
+    "一発": {
+     "pct": 10.31106,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.25
+    },
+    "槍槓": {
+     "pct": 0.0448,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.0
+    },
+    "嶺上開花": {
+     "pct": 0.29442,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.74
+    },
+    "海底摸月": {
+     "pct": 0.33282,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.85
+    },
+    "河底撈魚": {
+     "pct": 0.62084,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.14
+    },
+    "平和": {
+     "pct": 23.31669,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.45
+    },
+    "断幺九": {
+     "pct": 14.1193,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.51
+    },
+    "一盃口": {
+     "pct": 5.51715,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.7
+    },
+    "自風 東": {
+     "pct": 2.57296,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.04
+    },
+    "自風 南": {
+     "pct": 2.29135,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.2
+    },
+    "自風 西": {
+     "pct": 2.03533,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.75
+    },
+    "自風 北": {
+     "pct": 1.90732,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.89
+    },
+    "場風 東": {
+     "pct": 4.58909,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.17
+    },
+    "場風 南": {
+     "pct": 4.06426,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.94
+    },
+    "場風 西": {
+     "pct": 0.0192,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.33
+    },
+    "役牌 白": {
+     "pct": 8.31413,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.79
+    },
+    "役牌 發": {
+     "pct": 8.80056,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.79
+    },
+    "役牌 中": {
+     "pct": 8.25653,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.78
+    },
+    "両立直": {
+     "pct": 0.23682,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.27
+    },
+    "七対子": {
+     "pct": 2.73297,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.22
+    },
+    "混全帯幺九": {
+     "pct": 1.43369,
+     "avg_han": 1.14,
+     "avg_fukugo_han": 3.36
+    },
+    "一気通貫": {
+     "pct": 1.89452,
+     "avg_han": 1.53,
+     "avg_fukugo_han": 3.71
+    },
+    "三色同順": {
+     "pct": 3.80824,
+     "avg_han": 1.61,
+     "avg_fukugo_han": 3.66
+    },
+    "三色同刻": {
+     "pct": 0.0448,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 3.86
+    },
+    "対々和": {
+     "pct": 3.99386,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.06
+    },
+    "三暗刻": {
+     "pct": 0.80005,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.34
+    },
+    "小三元": {
+     "pct": 0.16641,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.81
+    },
+    "混老頭": {
+     "pct": 0.0512,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.13
+    },
+    "二盃口": {
+     "pct": 0.0576,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.22
+    },
+    "純全帯幺九": {
+     "pct": 0.40963,
+     "avg_han": 2.31,
+     "avg_fukugo_han": 3.86
+    },
+    "混一色": {
+     "pct": 8.07092,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 4.12
+    },
+    "清一色": {
+     "pct": 1.01767,
+     "avg_han": 5.11,
+     "avg_fukugo_han": 5.8
+    },
+    "大三元": {
+     "pct": 0.0256,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.0512,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.0064,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.0064,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.0384,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.0064,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 39.81695,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 3.75
+    },
+    "裏ドラ": {
+     "pct": 14.48413,
+     "avg_han": 1.36,
+     "avg_fukugo_han": 4.34
+    }
+   }
+  },
+  "9": {
+   "label": "一般南喰赤",
+   "total_hule": 817025,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 18.90505,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.36
+    },
+    "立直": {
+     "pct": 42.19394,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.92
+    },
+    "一発": {
+     "pct": 9.15492,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.74
+    },
+    "槍槓": {
+     "pct": 0.04235,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.8
+    },
+    "嶺上開花": {
+     "pct": 0.26939,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.5
+    },
+    "海底摸月": {
+     "pct": 0.34785,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.72
+    },
+    "河底撈魚": {
+     "pct": 0.59349,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.98
+    },
+    "平和": {
+     "pct": 20.52679,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.05
+    },
+    "断幺九": {
+     "pct": 23.09281,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.36
+    },
+    "一盃口": {
+     "pct": 4.29399,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.31
+    },
+    "自風 東": {
+     "pct": 2.63603,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.41
+    },
+    "自風 南": {
+     "pct": 2.13041,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.44
+    },
+    "自風 西": {
+     "pct": 1.77008,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.03
+    },
+    "自風 北": {
+     "pct": 1.71733,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.06
+    },
+    "場風 東": {
+     "pct": 4.6449,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.31
+    },
+    "場風 南": {
+     "pct": 3.45669,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.26
+    },
+    "場風 西": {
+     "pct": 0.02142,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.17
+    },
+    "役牌 白": {
+     "pct": 7.75558,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.03
+    },
+    "役牌 發": {
+     "pct": 7.73722,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.06
+    },
+    "役牌 中": {
+     "pct": 7.76586,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.04
+    },
+    "両立直": {
+     "pct": 0.18298,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.4
+    },
+    "七対子": {
+     "pct": 2.44154,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.58
+    },
+    "混全帯幺九": {
+     "pct": 1.05284,
+     "avg_han": 1.15,
+     "avg_fukugo_han": 3.35
+    },
+    "一気通貫": {
+     "pct": 1.65491,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 4.15
+    },
+    "三色同順": {
+     "pct": 3.64885,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 4.17
+    },
+    "三色同刻": {
+     "pct": 0.0328,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.25
+    },
+    "三槓子": {
+     "pct": 0.00306,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.96
+    },
+    "対々和": {
+     "pct": 2.74753,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.61
+    },
+    "三暗刻": {
+     "pct": 0.68713,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.92
+    },
+    "小三元": {
+     "pct": 0.12093,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.26
+    },
+    "混老頭": {
+     "pct": 0.05496,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.95
+    },
+    "二盃口": {
+     "pct": 0.05434,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.29
+    },
+    "純全帯幺九": {
+     "pct": 0.32325,
+     "avg_han": 2.32,
+     "avg_fukugo_han": 3.93
+    },
+    "混一色": {
+     "pct": 6.12197,
+     "avg_han": 2.09,
+     "avg_fukugo_han": 4.34
+    },
+    "清一色": {
+     "pct": 0.81038,
+     "avg_han": 5.13,
+     "avg_fukugo_han": 6.27
+    },
+    "天和": {
+     "pct": 0.00037,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00024,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.03072,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.21
+    },
+    "四暗刻": {
+     "pct": 0.03586,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.00526,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.00477,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.33
+    },
+    "緑一色": {
+     "pct": 0.00086,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00135,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.00012,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.0284,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00049,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00037,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00918,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.04
+    },
+    "ドラ": {
+     "pct": 39.20835,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 4.1
+    },
+    "裏ドラ": {
+     "pct": 13.71023,
+     "avg_han": 1.33,
+     "avg_fukugo_han": 4.82
+    },
+    "赤ドラ": {
+     "pct": 42.96539,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.86
+    }
+   }
+  },
+  "17": {
+   "label": "三一般東喰赤",
+   "total_hule": 228394,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 26.22004,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.63
+    },
+    "立直": {
+     "pct": 46.89878,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.28
+    },
+    "一発": {
+     "pct": 10.54931,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.94
+    },
+    "槍槓": {
+     "pct": 0.03941,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.28
+    },
+    "嶺上開花": {
+     "pct": 1.96853,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.73
+    },
+    "海底摸月": {
+     "pct": 0.40062,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.7
+    },
+    "河底撈魚": {
+     "pct": 0.46148,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.16
+    },
+    "平和": {
+     "pct": 15.33797,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.26
+    },
+    "断幺九": {
+     "pct": 7.56981,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.09
+    },
+    "一盃口": {
+     "pct": 8.19987,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.62
+    },
+    "自風 東": {
+     "pct": 4.52683,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.39
+    },
+    "自風 南": {
+     "pct": 3.30657,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.72
+    },
+    "自風 西": {
+     "pct": 2.85997,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.7
+    },
+    "場風 東": {
+     "pct": 10.74371,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.99
+    },
+    "場風 南": {
+     "pct": 0.2071,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.49
+    },
+    "役牌 白": {
+     "pct": 10.31595,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.7
+    },
+    "役牌 發": {
+     "pct": 10.31157,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.69
+    },
+    "役牌 中": {
+     "pct": 10.18416,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.7
+    },
+    "両立直": {
+     "pct": 0.19965,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.16
+    },
+    "七対子": {
+     "pct": 4.12051,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.71
+    },
+    "混全帯幺九": {
+     "pct": 1.00134,
+     "avg_han": 1.28,
+     "avg_fukugo_han": 5.0
+    },
+    "一気通貫": {
+     "pct": 2.81268,
+     "avg_han": 1.89,
+     "avg_fukugo_han": 6.31
+    },
+    "三色同刻": {
+     "pct": 0.03371,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.74
+    },
+    "三槓子": {
+     "pct": 0.01401,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 10.38
+    },
+    "対々和": {
+     "pct": 4.508,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.36
+    },
+    "三暗刻": {
+     "pct": 1.82623,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.74
+    },
+    "小三元": {
+     "pct": 0.25307,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.96
+    },
+    "混老頭": {
+     "pct": 0.19221,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 8.05
+    },
+    "二盃口": {
+     "pct": 0.14974,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 8.15
+    },
+    "純全帯幺九": {
+     "pct": 0.14624,
+     "avg_han": 2.69,
+     "avg_fukugo_han": 5.72
+    },
+    "混一色": {
+     "pct": 13.48547,
+     "avg_han": 2.25,
+     "avg_fukugo_han": 6.01
+    },
+    "清一色": {
+     "pct": 1.98998,
+     "avg_han": 5.46,
+     "avg_fukugo_han": 8.52
+    },
+    "天和": {
+     "pct": 0.00088,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00044,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.0845,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.2
+    },
+    "四暗刻": {
+     "pct": 0.15412,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.04
+    },
+    "四暗刻単騎": {
+     "pct": 0.02145,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.01314,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.73
+    },
+    "緑一色": {
+     "pct": 0.00525,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.08
+    },
+    "清老頭": {
+     "pct": 0.0035,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.00482,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.19396,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.0035,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00044,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 26.0
+    },
+    "小四喜": {
+     "pct": 0.00525,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 77.62463,
+     "avg_han": 2.12,
+     "avg_fukugo_han": 5.24
+    },
+    "裏ドラ": {
+     "pct": 19.4055,
+     "avg_han": 1.51,
+     "avg_fukugo_han": 6.18
+    },
+    "赤ドラ": {
+     "pct": 37.64285,
+     "avg_han": 1.11,
+     "avg_fukugo_han": 5.37
+    }
+   }
+  },
+  "25": {
+   "label": "三一般南喰赤",
+   "total_hule": 869526,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 27.79296,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.64
+    },
+    "立直": {
+     "pct": 47.83307,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.29
+    },
+    "一発": {
+     "pct": 10.52435,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.95
+    },
+    "槍槓": {
+     "pct": 0.03266,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.0
+    },
+    "嶺上開花": {
+     "pct": 2.02766,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.75
+    },
+    "海底摸月": {
+     "pct": 0.42632,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.8
+    },
+    "河底撈魚": {
+     "pct": 0.4752,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.01
+    },
+    "平和": {
+     "pct": 15.95513,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.29
+    },
+    "断幺九": {
+     "pct": 7.46637,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.13
+    },
+    "一盃口": {
+     "pct": 8.3741,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.65
+    },
+    "自風 東": {
+     "pct": 4.38285,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.06
+    },
+    "自風 南": {
+     "pct": 3.37805,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.05
+    },
+    "自風 西": {
+     "pct": 2.79095,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.68
+    },
+    "場風 東": {
+     "pct": 6.1744,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.01
+    },
+    "場風 南": {
+     "pct": 4.26267,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.94
+    },
+    "場風 西": {
+     "pct": 0.03784,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.57
+    },
+    "役牌 白": {
+     "pct": 10.07767,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.7
+    },
+    "役牌 發": {
+     "pct": 10.03156,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.72
+    },
+    "役牌 中": {
+     "pct": 10.01557,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.69
+    },
+    "両立直": {
+     "pct": 0.19355,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.11
+    },
+    "七対子": {
+     "pct": 4.3756,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.69
+    },
+    "混全帯幺九": {
+     "pct": 0.94971,
+     "avg_han": 1.29,
+     "avg_fukugo_han": 4.97
+    },
+    "一気通貫": {
+     "pct": 2.85316,
+     "avg_han": 1.9,
+     "avg_fukugo_han": 6.32
+    },
+    "三色同刻": {
+     "pct": 0.0322,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.28
+    },
+    "三槓子": {
+     "pct": 0.00828,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 10.39
+    },
+    "対々和": {
+     "pct": 4.21218,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.41
+    },
+    "三暗刻": {
+     "pct": 1.91622,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.72
+    },
+    "小三元": {
+     "pct": 0.26049,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.9
+    },
+    "混老頭": {
+     "pct": 0.17883,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 8.03
+    },
+    "二盃口": {
+     "pct": 0.16319,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 8.29
+    },
+    "純全帯幺九": {
+     "pct": 0.15089,
+     "avg_han": 2.68,
+     "avg_fukugo_han": 5.8
+    },
+    "混一色": {
+     "pct": 12.78133,
+     "avg_han": 2.26,
+     "avg_fukugo_han": 6.05
+    },
+    "清一色": {
+     "pct": 1.92185,
+     "avg_han": 5.51,
+     "avg_fukugo_han": 8.6
+    },
+    "天和": {
+     "pct": 0.00081,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.86
+    },
+    "地和": {
+     "pct": 0.00069,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.09143,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.36
+    },
+    "四暗刻": {
+     "pct": 0.17228,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.04
+    },
+    "四暗刻単騎": {
+     "pct": 0.02128,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.01484,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 15.82
+    },
+    "緑一色": {
+     "pct": 0.00506,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.3
+    },
+    "清老頭": {
+     "pct": 0.00322,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.00472,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "純正九蓮宝燈": {
+     "pct": 0.00012,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.21678,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.01
+    },
+    "国士無双１３面": {
+     "pct": 0.00345,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00046,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.25
+    },
+    "小四喜": {
+     "pct": 0.01001,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.34
+    },
+    "ドラ": {
+     "pct": 77.81366,
+     "avg_han": 2.11,
+     "avg_fukugo_han": 5.24
+    },
+    "裏ドラ": {
+     "pct": 19.64197,
+     "avg_han": 1.49,
+     "avg_fukugo_han": 6.18
+    },
+    "赤ドラ": {
+     "pct": 37.9539,
+     "avg_han": 1.11,
+     "avg_fukugo_han": 5.4
+    }
+   }
+  },
+  "129": {
+   "label": "上級東喰赤",
+   "total_hule": 166482,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 19.05732,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.29
+    },
+    "立直": {
+     "pct": 39.57365,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.87
+    },
+    "一発": {
+     "pct": 8.51143,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.66
+    },
+    "槍槓": {
+     "pct": 0.03724,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.84
+    },
+    "嶺上開花": {
+     "pct": 0.2751,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.44
+    },
+    "海底摸月": {
+     "pct": 0.30814,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.65
+    },
+    "河底撈魚": {
+     "pct": 0.48774,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.92
+    },
+    "平和": {
+     "pct": 20.54877,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.94
+    },
+    "断幺九": {
+     "pct": 22.81388,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.25
+    },
+    "一盃口": {
+     "pct": 4.14279,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.17
+    },
+    "自風 東": {
+     "pct": 2.74324,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.6
+    },
+    "自風 南": {
+     "pct": 1.97979,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.97
+    },
+    "自風 西": {
+     "pct": 1.74734,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "自風 北": {
+     "pct": 1.73773,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "場風 東": {
+     "pct": 8.07775,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.19
+    },
+    "場風 南": {
+     "pct": 0.20843,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.93
+    },
+    "役牌 白": {
+     "pct": 7.9426,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.94
+    },
+    "役牌 發": {
+     "pct": 7.97744,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.94
+    },
+    "役牌 中": {
+     "pct": 7.99065,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.94
+    },
+    "両立直": {
+     "pct": 0.182,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.33
+    },
+    "七対子": {
+     "pct": 2.38464,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.47
+    },
+    "混全帯幺九": {
+     "pct": 0.98209,
+     "avg_han": 1.14,
+     "avg_fukugo_han": 3.3
+    },
+    "一気通貫": {
+     "pct": 1.48304,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 3.97
+    },
+    "三色同順": {
+     "pct": 3.60399,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 4.08
+    },
+    "三色同刻": {
+     "pct": 0.02583,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.91
+    },
+    "三槓子": {
+     "pct": 0.0024,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 8.75
+    },
+    "対々和": {
+     "pct": 2.39485,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.52
+    },
+    "三暗刻": {
+     "pct": 0.63791,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.81
+    },
+    "小三元": {
+     "pct": 0.11713,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.16
+    },
+    "混老頭": {
+     "pct": 0.05046,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.89
+    },
+    "二盃口": {
+     "pct": 0.03724,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.76
+    },
+    "純全帯幺九": {
+     "pct": 0.29733,
+     "avg_han": 2.31,
+     "avg_fukugo_han": 3.84
+    },
+    "混一色": {
+     "pct": 5.72374,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 4.27
+    },
+    "清一色": {
+     "pct": 0.73702,
+     "avg_han": 5.12,
+     "avg_fukugo_han": 6.17
+    },
+    "地和": {
+     "pct": 0.0012,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.03484,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.03304,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.0036,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.0042,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.71
+    },
+    "緑一色": {
+     "pct": 0.0006,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.0006,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.0018,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.02343,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.01141,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.37
+    },
+    "ドラ": {
+     "pct": 38.93995,
+     "avg_han": 1.53,
+     "avg_fukugo_han": 4.01
+    },
+    "裏ドラ": {
+     "pct": 12.94855,
+     "avg_han": 1.34,
+     "avg_fukugo_han": 4.77
+    },
+    "赤ドラ": {
+     "pct": 42.63584,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.78
+    }
+   }
+  },
+  "143": {
+   "label": "上級南",
+   "total_hule": 1379,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 22.48006,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.91
+    },
+    "立直": {
+     "pct": 44.74257,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.36
+    },
+    "一発": {
+     "pct": 8.99202,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.26
+    },
+    "嶺上開花": {
+     "pct": 0.07252,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.0
+    },
+    "海底摸月": {
+     "pct": 0.4351,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.33
+    },
+    "河底撈魚": {
+     "pct": 0.72516,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.6
+    },
+    "平和": {
+     "pct": 21.3198,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.39
+    },
+    "断幺九": {
+     "pct": 12.61784,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.45
+    },
+    "一盃口": {
+     "pct": 5.87382,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.7
+    },
+    "自風 東": {
+     "pct": 3.19072,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.05
+    },
+    "自風 南": {
+     "pct": 2.24801,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.45
+    },
+    "自風 西": {
+     "pct": 2.24801,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.84
+    },
+    "自風 北": {
+     "pct": 1.52284,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.81
+    },
+    "場風 東": {
+     "pct": 4.13343,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.23
+    },
+    "場風 南": {
+     "pct": 3.48078,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.21
+    },
+    "役牌 白": {
+     "pct": 8.04931,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.59
+    },
+    "役牌 發": {
+     "pct": 9.49964,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.73
+    },
+    "役牌 中": {
+     "pct": 7.97679,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.65
+    },
+    "両立直": {
+     "pct": 0.4351,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 3.83
+    },
+    "七対子": {
+     "pct": 3.33575,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.07
+    },
+    "混全帯幺九": {
+     "pct": 1.16026,
+     "avg_han": 1.06,
+     "avg_fukugo_han": 3.06
+    },
+    "一気通貫": {
+     "pct": 2.17549,
+     "avg_han": 1.6,
+     "avg_fukugo_han": 4.4
+    },
+    "三色同順": {
+     "pct": 4.64104,
+     "avg_han": 1.59,
+     "avg_fukugo_han": 3.55
+    },
+    "三色同刻": {
+     "pct": 0.07252,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.0
+    },
+    "対々和": {
+     "pct": 2.03046,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 3.79
+    },
+    "三暗刻": {
+     "pct": 0.94271,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.08
+    },
+    "小三元": {
+     "pct": 0.07252,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.0
+    },
+    "混老頭": {
+     "pct": 0.07252,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.0
+    },
+    "二盃口": {
+     "pct": 0.14503,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 5.0
+    },
+    "純全帯幺九": {
+     "pct": 0.36258,
+     "avg_han": 2.4,
+     "avg_fukugo_han": 4.0
+    },
+    "混一色": {
+     "pct": 8.62944,
+     "avg_han": 2.09,
+     "avg_fukugo_han": 3.84
+    },
+    "清一色": {
+     "pct": 0.8702,
+     "avg_han": 5.08,
+     "avg_fukugo_han": 5.58
+    },
+    "四暗刻": {
+     "pct": 0.07252,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.07252,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 39.95649,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 3.68
+    },
+    "裏ドラ": {
+     "pct": 14.79333,
+     "avg_han": 1.37,
+     "avg_fukugo_han": 4.33
+    }
+   }
+  },
+  "137": {
+   "label": "上級南喰赤",
+   "total_hule": 627399,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 20.98473,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.32
+    },
+    "立直": {
+     "pct": 40.82028,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.92
+    },
+    "一発": {
+     "pct": 8.41841,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.74
+    },
+    "槍槓": {
+     "pct": 0.03507,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.75
+    },
+    "嶺上開花": {
+     "pct": 0.27064,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.52
+    },
+    "海底摸月": {
+     "pct": 0.38333,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.69
+    },
+    "河底撈魚": {
+     "pct": 0.51227,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.9
+    },
+    "平和": {
+     "pct": 20.91014,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.01
+    },
+    "断幺九": {
+     "pct": 22.61368,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.33
+    },
+    "一盃口": {
+     "pct": 4.22522,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.23
+    },
+    "自風 東": {
+     "pct": 2.57476,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.32
+    },
+    "自風 南": {
+     "pct": 2.20259,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.34
+    },
+    "自風 西": {
+     "pct": 1.83025,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "自風 北": {
+     "pct": 1.73382,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.94
+    },
+    "場風 東": {
+     "pct": 4.46223,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.22
+    },
+    "場風 南": {
+     "pct": 3.62258,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.17
+    },
+    "場風 西": {
+     "pct": 0.02981,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.84
+    },
+    "役牌 白": {
+     "pct": 7.76141,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "役牌 發": {
+     "pct": 7.81799,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "役牌 中": {
+     "pct": 7.84891,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "両立直": {
+     "pct": 0.19589,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.44
+    },
+    "七対子": {
+     "pct": 2.63628,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.51
+    },
+    "混全帯幺九": {
+     "pct": 0.9439,
+     "avg_han": 1.16,
+     "avg_fukugo_han": 3.35
+    },
+    "一気通貫": {
+     "pct": 1.57922,
+     "avg_han": 1.57,
+     "avg_fukugo_han": 4.1
+    },
+    "三色同順": {
+     "pct": 3.62672,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 4.14
+    },
+    "三色同刻": {
+     "pct": 0.03299,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.77
+    },
+    "三槓子": {
+     "pct": 0.00303,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.42
+    },
+    "対々和": {
+     "pct": 2.27463,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.57
+    },
+    "三暗刻": {
+     "pct": 0.67246,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.79
+    },
+    "小三元": {
+     "pct": 0.11205,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.18
+    },
+    "混老頭": {
+     "pct": 0.04176,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.87
+    },
+    "二盃口": {
+     "pct": 0.04128,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.31
+    },
+    "純全帯幺九": {
+     "pct": 0.29917,
+     "avg_han": 2.34,
+     "avg_fukugo_han": 3.93
+    },
+    "混一色": {
+     "pct": 5.70466,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 4.25
+    },
+    "清一色": {
+     "pct": 0.70976,
+     "avg_han": 5.14,
+     "avg_fukugo_han": 6.27
+    },
+    "天和": {
+     "pct": 0.0008,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00096,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.03299,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.06
+    },
+    "四暗刻": {
+     "pct": 0.04064,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.00446,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.00239,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 15.6
+    },
+    "緑一色": {
+     "pct": 0.0008,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00112,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.00112,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.02455,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00048,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00064,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.25
+    },
+    "小四喜": {
+     "pct": 0.00924,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.22
+    },
+    "ドラ": {
+     "pct": 39.37829,
+     "avg_han": 1.52,
+     "avg_fukugo_han": 4.04
+    },
+    "裏ドラ": {
+     "pct": 13.12339,
+     "avg_han": 1.33,
+     "avg_fukugo_han": 4.82
+    },
+    "赤ドラ": {
+     "pct": 42.87383,
+     "avg_han": 1.19,
+     "avg_fukugo_han": 3.82
+    }
+   }
+  },
+  "145": {
+   "label": "三上級東喰赤",
+   "total_hule": 1041,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 22.67051,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.45
+    },
+    "立直": {
+     "pct": 46.78194,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.22
+    },
+    "一発": {
+     "pct": 9.51009,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.65
+    },
+    "嶺上開花": {
+     "pct": 1.72911,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 8.06
+    },
+    "海底摸月": {
+     "pct": 0.48031,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 7.4
+    },
+    "河底撈魚": {
+     "pct": 0.09606,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 7.0
+    },
+    "平和": {
+     "pct": 14.50528,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.08
+    },
+    "断幺九": {
+     "pct": 8.06916,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.37
+    },
+    "一盃口": {
+     "pct": 8.16523,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.61
+    },
+    "自風 東": {
+     "pct": 4.13064,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.6
+    },
+    "自風 南": {
+     "pct": 4.32277,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.87
+    },
+    "自風 西": {
+     "pct": 3.45821,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.5
+    },
+    "場風 東": {
+     "pct": 9.89433,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.01
+    },
+    "場風 南": {
+     "pct": 0.28818,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.67
+    },
+    "役牌 白": {
+     "pct": 10.18252,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.0
+    },
+    "役牌 發": {
+     "pct": 10.08646,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.66
+    },
+    "役牌 中": {
+     "pct": 11.81556,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.58
+    },
+    "両立直": {
+     "pct": 0.09606,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.0
+    },
+    "七対子": {
+     "pct": 3.7464,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.9
+    },
+    "混全帯幺九": {
+     "pct": 1.05668,
+     "avg_han": 1.09,
+     "avg_fukugo_han": 6.27
+    },
+    "一気通貫": {
+     "pct": 2.68972,
+     "avg_han": 1.75,
+     "avg_fukugo_han": 6.04
+    },
+    "三色同刻": {
+     "pct": 0.09606,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 2.0
+    },
+    "対々和": {
+     "pct": 4.9952,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.85
+    },
+    "三暗刻": {
+     "pct": 2.4976,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.23
+    },
+    "小三元": {
+     "pct": 0.48031,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.4
+    },
+    "混老頭": {
+     "pct": 0.28818,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.67
+    },
+    "二盃口": {
+     "pct": 0.19212,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 10.0
+    },
+    "混一色": {
+     "pct": 12.00768,
+     "avg_han": 2.22,
+     "avg_fukugo_han": 6.12
+    },
+    "清一色": {
+     "pct": 2.30548,
+     "avg_han": 5.46,
+     "avg_fukugo_han": 7.58
+    },
+    "大三元": {
+     "pct": 0.19212,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.09606,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 78.38617,
+     "avg_han": 2.19,
+     "avg_fukugo_han": 5.26
+    },
+    "裏ドラ": {
+     "pct": 19.40442,
+     "avg_han": 1.47,
+     "avg_fukugo_han": 6.17
+    },
+    "赤ドラ": {
+     "pct": 38.52065,
+     "avg_han": 1.12,
+     "avg_fukugo_han": 5.43
+    }
+   }
+  },
+  "153": {
+   "label": "三上級南喰赤",
+   "total_hule": 550409,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 29.23771,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.54
+    },
+    "立直": {
+     "pct": 45.38916,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.22
+    },
+    "一発": {
+     "pct": 9.82996,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.88
+    },
+    "槍槓": {
+     "pct": 0.03034,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.98
+    },
+    "嶺上開花": {
+     "pct": 2.06955,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.72
+    },
+    "海底摸月": {
+     "pct": 0.4146,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.75
+    },
+    "河底撈魚": {
+     "pct": 0.38099,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.95
+    },
+    "平和": {
+     "pct": 16.20213,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.17
+    },
+    "断幺九": {
+     "pct": 7.25006,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.02
+    },
+    "一盃口": {
+     "pct": 8.12196,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.5
+    },
+    "自風 東": {
+     "pct": 4.19488,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.91
+    },
+    "自風 南": {
+     "pct": 3.51212,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.89
+    },
+    "自風 西": {
+     "pct": 2.88349,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.51
+    },
+    "場風 東": {
+     "pct": 5.99336,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.88
+    },
+    "場風 南": {
+     "pct": 4.49974,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.78
+    },
+    "場風 西": {
+     "pct": 0.04687,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.26
+    },
+    "役牌 白": {
+     "pct": 10.09649,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.54
+    },
+    "役牌 發": {
+     "pct": 10.19006,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.55
+    },
+    "役牌 中": {
+     "pct": 10.17898,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.55
+    },
+    "両立直": {
+     "pct": 0.18223,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.17
+    },
+    "七対子": {
+     "pct": 4.41163,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.58
+    },
+    "混全帯幺九": {
+     "pct": 0.90751,
+     "avg_han": 1.28,
+     "avg_fukugo_han": 4.92
+    },
+    "一気通貫": {
+     "pct": 2.74905,
+     "avg_han": 1.9,
+     "avg_fukugo_han": 6.22
+    },
+    "三色同刻": {
+     "pct": 0.02743,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.22
+    },
+    "三槓子": {
+     "pct": 0.00636,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 10.6
+    },
+    "対々和": {
+     "pct": 3.5172,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.36
+    },
+    "三暗刻": {
+     "pct": 1.79939,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.58
+    },
+    "小三元": {
+     "pct": 0.24545,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.71
+    },
+    "混老頭": {
+     "pct": 0.14971,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 8.03
+    },
+    "二盃口": {
+     "pct": 0.1617,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 7.77
+    },
+    "純全帯幺九": {
+     "pct": 0.14934,
+     "avg_han": 2.71,
+     "avg_fukugo_han": 5.78
+    },
+    "混一色": {
+     "pct": 11.73909,
+     "avg_han": 2.25,
+     "avg_fukugo_han": 5.92
+    },
+    "清一色": {
+     "pct": 1.71563,
+     "avg_han": 5.51,
+     "avg_fukugo_han": 8.45
+    },
+    "天和": {
+     "pct": 0.00109,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00109,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.07976,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.36
+    },
+    "四暗刻": {
+     "pct": 0.1637,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.1
+    },
+    "四暗刻単騎": {
+     "pct": 0.01581,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.15
+    },
+    "字一色": {
+     "pct": 0.01036,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 17.79
+    },
+    "緑一色": {
+     "pct": 0.00636,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00509,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.46
+    },
+    "九蓮宝燈": {
+     "pct": 0.00436,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "純正九蓮宝燈": {
+     "pct": 0.00018,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.18423,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00363,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00018,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00908,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 15.6
+    },
+    "ドラ": {
+     "pct": 77.85338,
+     "avg_han": 2.1,
+     "avg_fukugo_han": 5.14
+    },
+    "裏ドラ": {
+     "pct": 18.62015,
+     "avg_han": 1.48,
+     "avg_fukugo_han": 6.11
+    },
+    "赤ドラ": {
+     "pct": 37.94633,
+     "avg_han": 1.11,
+     "avg_fukugo_han": 5.3
+    }
+   }
+  },
+  "33": {
+   "label": "特上東喰赤",
+   "total_hule": 92254,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 21.4072,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.27
+    },
+    "立直": {
+     "pct": 38.71702,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.86
+    },
+    "一発": {
+     "pct": 7.86958,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.69
+    },
+    "槍槓": {
+     "pct": 0.03685,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.38
+    },
+    "嶺上開花": {
+     "pct": 0.24498,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.23
+    },
+    "海底摸月": {
+     "pct": 0.36421,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.54
+    },
+    "河底撈魚": {
+     "pct": 0.46285,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.77
+    },
+    "平和": {
+     "pct": 19.99805,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.96
+    },
+    "断幺九": {
+     "pct": 22.62341,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.2
+    },
+    "一盃口": {
+     "pct": 3.9749,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.16
+    },
+    "自風 東": {
+     "pct": 2.64054,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.48
+    },
+    "自風 南": {
+     "pct": 2.12457,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.76
+    },
+    "自風 西": {
+     "pct": 1.9262,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.73
+    },
+    "自風 北": {
+     "pct": 1.78204,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.74
+    },
+    "場風 東": {
+     "pct": 7.96171,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.03
+    },
+    "場風 南": {
+     "pct": 0.23739,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.74
+    },
+    "役牌 白": {
+     "pct": 7.9086,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.81
+    },
+    "役牌 發": {
+     "pct": 7.89559,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.8
+    },
+    "役牌 中": {
+     "pct": 7.95738,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.79
+    },
+    "両立直": {
+     "pct": 0.18644,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.43
+    },
+    "七対子": {
+     "pct": 2.67197,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.45
+    },
+    "混全帯幺九": {
+     "pct": 0.89102,
+     "avg_han": 1.16,
+     "avg_fukugo_han": 3.33
+    },
+    "一気通貫": {
+     "pct": 1.54356,
+     "avg_han": 1.53,
+     "avg_fukugo_han": 3.84
+    },
+    "三色同順": {
+     "pct": 3.64429,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 4.02
+    },
+    "三色同刻": {
+     "pct": 0.02818,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.23
+    },
+    "三槓子": {
+     "pct": 0.00108,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.0
+    },
+    "対々和": {
+     "pct": 1.89802,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.4
+    },
+    "三暗刻": {
+     "pct": 0.65038,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.7
+    },
+    "小三元": {
+     "pct": 0.08563,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.99
+    },
+    "混老頭": {
+     "pct": 0.04119,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.0
+    },
+    "二盃口": {
+     "pct": 0.03469,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.0
+    },
+    "純全帯幺九": {
+     "pct": 0.29917,
+     "avg_han": 2.32,
+     "avg_fukugo_han": 3.76
+    },
+    "混一色": {
+     "pct": 5.10439,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 4.13
+    },
+    "清一色": {
+     "pct": 0.6222,
+     "avg_han": 5.1,
+     "avg_fukugo_han": 6.02
+    },
+    "天和": {
+     "pct": 0.00108,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00108,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.01626,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.03794,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.00759,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.00325,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 17.33
+    },
+    "緑一色": {
+     "pct": 0.00217,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.01734,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00976,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.44
+    },
+    "ドラ": {
+     "pct": 38.34847,
+     "avg_han": 1.5,
+     "avg_fukugo_han": 3.94
+    },
+    "裏ドラ": {
+     "pct": 12.51436,
+     "avg_han": 1.32,
+     "avg_fukugo_han": 4.72
+    },
+    "赤ドラ": {
+     "pct": 42.56834,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.72
+    }
+   }
+  },
+  "41": {
+   "label": "特上南喰赤",
+   "total_hule": 501580,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 23.37813,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.33
+    },
+    "立直": {
+     "pct": 41.63204,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.92
+    },
+    "一発": {
+     "pct": 8.18494,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.76
+    },
+    "槍槓": {
+     "pct": 0.02412,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.72
+    },
+    "嶺上開花": {
+     "pct": 0.26656,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.58
+    },
+    "海底摸月": {
+     "pct": 0.41349,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.76
+    },
+    "河底撈魚": {
+     "pct": 0.45576,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.86
+    },
+    "平和": {
+     "pct": 20.67965,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.07
+    },
+    "断幺九": {
+     "pct": 21.84517,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.33
+    },
+    "一盃口": {
+     "pct": 3.99537,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.25
+    },
+    "自風 東": {
+     "pct": 2.48335,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.23
+    },
+    "自風 南": {
+     "pct": 2.22397,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.24
+    },
+    "自風 西": {
+     "pct": 1.90219,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.85
+    },
+    "自風 北": {
+     "pct": 1.79553,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.83
+    },
+    "場風 東": {
+     "pct": 4.35265,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.15
+    },
+    "場風 南": {
+     "pct": 3.57869,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.02
+    },
+    "場風 西": {
+     "pct": 0.04466,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.81
+    },
+    "役牌 白": {
+     "pct": 7.73835,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.85
+    },
+    "役牌 發": {
+     "pct": 7.849,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.84
+    },
+    "役牌 中": {
+     "pct": 7.87033,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.84
+    },
+    "両立直": {
+     "pct": 0.19399,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.55
+    },
+    "七対子": {
+     "pct": 2.90083,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.54
+    },
+    "混全帯幺九": {
+     "pct": 0.89716,
+     "avg_han": 1.16,
+     "avg_fukugo_han": 3.33
+    },
+    "一気通貫": {
+     "pct": 1.47255,
+     "avg_han": 1.56,
+     "avg_fukugo_han": 4.06
+    },
+    "三色同順": {
+     "pct": 3.71366,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 4.09
+    },
+    "三色同刻": {
+     "pct": 0.03369,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.88
+    },
+    "三槓子": {
+     "pct": 0.0006,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 9.67
+    },
+    "対々和": {
+     "pct": 1.81506,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.55
+    },
+    "三暗刻": {
+     "pct": 0.6661,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.71
+    },
+    "小三元": {
+     "pct": 0.08453,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.04
+    },
+    "混老頭": {
+     "pct": 0.04027,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.8
+    },
+    "二盃口": {
+     "pct": 0.04107,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 6.24
+    },
+    "純全帯幺九": {
+     "pct": 0.28011,
+     "avg_han": 2.32,
+     "avg_fukugo_han": 3.83
+    },
+    "混一色": {
+     "pct": 5.27194,
+     "avg_han": 2.09,
+     "avg_fukugo_han": 4.16
+    },
+    "清一色": {
+     "pct": 0.60469,
+     "avg_han": 5.13,
+     "avg_fukugo_han": 6.17
+    },
+    "地和": {
+     "pct": 0.001,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.02313,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.04167,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.06
+    },
+    "四暗刻単騎": {
+     "pct": 0.00558,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.0012,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "緑一色": {
+     "pct": 0.0008,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.0008,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.25
+    },
+    "九蓮宝燈": {
+     "pct": 0.0002,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.02771,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.0002,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00837,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 39.11799,
+     "avg_han": 1.5,
+     "avg_fukugo_han": 4.02
+    },
+    "裏ドラ": {
+     "pct": 13.30276,
+     "avg_han": 1.32,
+     "avg_fukugo_han": 4.81
+    },
+    "赤ドラ": {
+     "pct": 42.94689,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.81
+    }
+   }
+  },
+  "57": {
+   "label": "三特上南喰赤",
+   "total_hule": 473760,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 31.74181,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.48
+    },
+    "立直": {
+     "pct": 44.81003,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.17
+    },
+    "一発": {
+     "pct": 9.44487,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.84
+    },
+    "槍槓": {
+     "pct": 0.01625,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.71
+    },
+    "嶺上開花": {
+     "pct": 2.14919,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.6
+    },
+    "海底摸月": {
+     "pct": 0.47091,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.6
+    },
+    "河底撈魚": {
+     "pct": 0.31028,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.72
+    },
+    "平和": {
+     "pct": 16.47754,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.13
+    },
+    "断幺九": {
+     "pct": 7.0998,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.95
+    },
+    "一盃口": {
+     "pct": 7.9783,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.38
+    },
+    "自風 東": {
+     "pct": 4.13437,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.69
+    },
+    "自風 南": {
+     "pct": 3.46505,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.7
+    },
+    "自風 西": {
+     "pct": 2.86917,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.31
+    },
+    "場風 東": {
+     "pct": 5.75249,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.69
+    },
+    "場風 南": {
+     "pct": 4.5274,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.61
+    },
+    "場風 西": {
+     "pct": 0.06016,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.12
+    },
+    "役牌 白": {
+     "pct": 9.93689,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.36
+    },
+    "役牌 發": {
+     "pct": 9.99894,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.38
+    },
+    "役牌 中": {
+     "pct": 9.96053,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.38
+    },
+    "両立直": {
+     "pct": 0.1773,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.25
+    },
+    "七対子": {
+     "pct": 4.74502,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.54
+    },
+    "混全帯幺九": {
+     "pct": 0.84811,
+     "avg_han": 1.29,
+     "avg_fukugo_han": 4.82
+    },
+    "一気通貫": {
+     "pct": 2.62686,
+     "avg_han": 1.9,
+     "avg_fukugo_han": 6.06
+    },
+    "三色同刻": {
+     "pct": 0.02892,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.69
+    },
+    "三槓子": {
+     "pct": 0.00401,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 9.32
+    },
+    "対々和": {
+     "pct": 2.69081,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.24
+    },
+    "三暗刻": {
+     "pct": 1.78719,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.34
+    },
+    "小三元": {
+     "pct": 0.1849,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.43
+    },
+    "混老頭": {
+     "pct": 0.10892,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.79
+    },
+    "二盃口": {
+     "pct": 0.14184,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 7.89
+    },
+    "純全帯幺九": {
+     "pct": 0.1429,
+     "avg_han": 2.66,
+     "avg_fukugo_han": 5.61
+    },
+    "混一色": {
+     "pct": 10.16401,
+     "avg_han": 2.26,
+     "avg_fukugo_han": 5.78
+    },
+    "清一色": {
+     "pct": 1.45833,
+     "avg_han": 5.51,
+     "avg_fukugo_han": 8.32
+    },
+    "天和": {
+     "pct": 0.00021,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00169,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.0667,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.04
+    },
+    "四暗刻": {
+     "pct": 0.1562,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.02
+    },
+    "四暗刻単騎": {
+     "pct": 0.01815,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.00507,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.79
+    },
+    "緑一色": {
+     "pct": 0.00401,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.68
+    },
+    "清老頭": {
+     "pct": 0.00401,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.0057,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.17709,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00211,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00865,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.9
+    },
+    "ドラ": {
+     "pct": 77.93862,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 5.04
+    },
+    "裏ドラ": {
+     "pct": 18.24088,
+     "avg_han": 1.46,
+     "avg_fukugo_han": 6.05
+    },
+    "赤ドラ": {
+     "pct": 37.8677,
+     "avg_han": 1.11,
+     "avg_fukugo_han": 5.22
+    }
+   }
+  },
+  "161": {
+   "label": "鳳凰東喰赤",
+   "total_hule": 3707,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 22.82169,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.22
+    },
+    "立直": {
+     "pct": 35.60831,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.87
+    },
+    "一発": {
+     "pct": 7.17561,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.61
+    },
+    "槍槓": {
+     "pct": 0.02698,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.0
+    },
+    "嶺上開花": {
+     "pct": 0.37766,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.57
+    },
+    "海底摸月": {
+     "pct": 0.53952,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.35
+    },
+    "河底撈魚": {
+     "pct": 0.29674,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.73
+    },
+    "平和": {
+     "pct": 18.77529,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.95
+    },
+    "断幺九": {
+     "pct": 22.90262,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.09
+    },
+    "一盃口": {
+     "pct": 4.1543,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.21
+    },
+    "自風 東": {
+     "pct": 2.91341,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.44
+    },
+    "自風 南": {
+     "pct": 1.94227,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.72
+    },
+    "自風 西": {
+     "pct": 1.75344,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.42
+    },
+    "自風 北": {
+     "pct": 1.9153,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.75
+    },
+    "場風 東": {
+     "pct": 8.11977,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.93
+    },
+    "場風 南": {
+     "pct": 0.26976,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.4
+    },
+    "役牌 白": {
+     "pct": 7.5263,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.59
+    },
+    "役牌 發": {
+     "pct": 8.65929,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.64
+    },
+    "役牌 中": {
+     "pct": 7.76909,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.62
+    },
+    "両立直": {
+     "pct": 0.16186,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 3.67
+    },
+    "七対子": {
+     "pct": 2.5897,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.36
+    },
+    "混全帯幺九": {
+     "pct": 1.02509,
+     "avg_han": 1.13,
+     "avg_fukugo_han": 2.61
+    },
+    "一気通貫": {
+     "pct": 1.4567,
+     "avg_han": 1.54,
+     "avg_fukugo_han": 3.56
+    },
+    "三色同順": {
+     "pct": 3.53385,
+     "avg_han": 1.36,
+     "avg_fukugo_han": 3.7
+    },
+    "三色同刻": {
+     "pct": 0.05395,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.0
+    },
+    "対々和": {
+     "pct": 1.42973,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.32
+    },
+    "三暗刻": {
+     "pct": 0.51254,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.37
+    },
+    "小三元": {
+     "pct": 0.02698,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.0
+    },
+    "混老頭": {
+     "pct": 0.02698,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.0
+    },
+    "二盃口": {
+     "pct": 0.08093,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 8.0
+    },
+    "純全帯幺九": {
+     "pct": 0.32371,
+     "avg_han": 2.58,
+     "avg_fukugo_han": 4.92
+    },
+    "混一色": {
+     "pct": 4.01942,
+     "avg_han": 2.03,
+     "avg_fukugo_han": 3.69
+    },
+    "清一色": {
+     "pct": 0.6744,
+     "avg_han": 5.08,
+     "avg_fukugo_han": 6.08
+    },
+    "四暗刻単騎": {
+     "pct": 0.02698,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 37.95522,
+     "avg_han": 1.48,
+     "avg_fukugo_han": 3.87
+    },
+    "裏ドラ": {
+     "pct": 12.355,
+     "avg_han": 1.33,
+     "avg_fukugo_han": 4.79
+    },
+    "赤ドラ": {
+     "pct": 42.89183,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.61
+    }
+   }
+  },
+  "169": {
+   "label": "鳳凰南喰赤",
+   "total_hule": 104176,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 24.63331,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.3
+    },
+    "立直": {
+     "pct": 40.88658,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.92
+    },
+    "一発": {
+     "pct": 7.78298,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.75
+    },
+    "槍槓": {
+     "pct": 0.01824,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.95
+    },
+    "嶺上開花": {
+     "pct": 0.25822,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.54
+    },
+    "海底摸月": {
+     "pct": 0.44924,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.64
+    },
+    "河底撈魚": {
+     "pct": 0.43772,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.88
+    },
+    "平和": {
+     "pct": 20.16395,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.08
+    },
+    "断幺九": {
+     "pct": 22.02331,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.28
+    },
+    "一盃口": {
+     "pct": 3.88285,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.21
+    },
+    "自風 東": {
+     "pct": 2.4929,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.18
+    },
+    "自風 南": {
+     "pct": 2.19244,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.16
+    },
+    "自風 西": {
+     "pct": 1.98222,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.71
+    },
+    "自風 北": {
+     "pct": 1.77008,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.69
+    },
+    "場風 東": {
+     "pct": 4.33017,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 3.06
+    },
+    "場風 南": {
+     "pct": 3.60256,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.93
+    },
+    "場風 西": {
+     "pct": 0.04224,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.77
+    },
+    "役牌 白": {
+     "pct": 7.79546,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.73
+    },
+    "役牌 發": {
+     "pct": 7.76186,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.74
+    },
+    "役牌 中": {
+     "pct": 7.85306,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 2.77
+    },
+    "両立直": {
+     "pct": 0.19582,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.54
+    },
+    "七対子": {
+     "pct": 3.00741,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.55
+    },
+    "混全帯幺九": {
+     "pct": 0.86296,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.27
+    },
+    "一気通貫": {
+     "pct": 1.38996,
+     "avg_han": 1.55,
+     "avg_fukugo_han": 3.97
+    },
+    "三色同順": {
+     "pct": 3.77726,
+     "avg_han": 1.52,
+     "avg_fukugo_han": 3.96
+    },
+    "三色同刻": {
+     "pct": 0.03168,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.79
+    },
+    "対々和": {
+     "pct": 1.50035,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.39
+    },
+    "三暗刻": {
+     "pct": 0.63546,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.54
+    },
+    "小三元": {
+     "pct": 0.06623,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.84
+    },
+    "混老頭": {
+     "pct": 0.02688,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.21
+    },
+    "二盃口": {
+     "pct": 0.04224,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 5.93
+    },
+    "純全帯幺九": {
+     "pct": 0.28221,
+     "avg_han": 2.3,
+     "avg_fukugo_han": 3.86
+    },
+    "混一色": {
+     "pct": 4.99923,
+     "avg_han": 2.08,
+     "avg_fukugo_han": 4.01
+    },
+    "清一色": {
+     "pct": 0.56635,
+     "avg_han": 5.12,
+     "avg_fukugo_han": 6.02
+    },
+    "地和": {
+     "pct": 0.00096,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.01632,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.03264,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.0048,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00096,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.01632,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00096,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "小四喜": {
+     "pct": 0.00672,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 38.34472,
+     "avg_han": 1.49,
+     "avg_fukugo_han": 3.98
+    },
+    "裏ドラ": {
+     "pct": 13.09803,
+     "avg_han": 1.32,
+     "avg_fukugo_han": 4.81
+    },
+    "赤ドラ": {
+     "pct": 42.95423,
+     "avg_han": 1.18,
+     "avg_fukugo_han": 3.78
+    }
+   }
+  },
+  "185": {
+   "label": "三鳳凰南喰赤",
+   "total_hule": 55054,
+   "yaku": {
+    "門前清自摸和": {
+     "pct": 35.35801,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.45
+    },
+    "立直": {
+     "pct": 47.24816,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.13
+    },
+    "一発": {
+     "pct": 9.71228,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.76
+    },
+    "槍槓": {
+     "pct": 0.00908,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.6
+    },
+    "嶺上開花": {
+     "pct": 2.30683,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.57
+    },
+    "海底摸月": {
+     "pct": 0.55763,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 6.64
+    },
+    "河底撈魚": {
+     "pct": 0.25793,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.43
+    },
+    "平和": {
+     "pct": 16.94155,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.22
+    },
+    "断幺九": {
+     "pct": 6.69524,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.04
+    },
+    "一盃口": {
+     "pct": 7.69971,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 5.36
+    },
+    "自風 東": {
+     "pct": 3.99426,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.62
+    },
+    "自風 南": {
+     "pct": 3.47477,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.57
+    },
+    "自風 西": {
+     "pct": 2.92259,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.24
+    },
+    "場風 東": {
+     "pct": 5.47099,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.62
+    },
+    "場風 南": {
+     "pct": 4.3975,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.49
+    },
+    "場風 西": {
+     "pct": 0.05994,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.18
+    },
+    "役牌 白": {
+     "pct": 9.50703,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.22
+    },
+    "役牌 發": {
+     "pct": 9.57424,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.23
+    },
+    "役牌 中": {
+     "pct": 9.5706,
+     "avg_han": 1.0,
+     "avg_fukugo_han": 4.27
+    },
+    "両立直": {
+     "pct": 0.16166,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 4.92
+    },
+    "七対子": {
+     "pct": 5.03687,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 5.44
+    },
+    "混全帯幺九": {
+     "pct": 0.8083,
+     "avg_han": 1.29,
+     "avg_fukugo_han": 4.56
+    },
+    "一気通貫": {
+     "pct": 2.31409,
+     "avg_han": 1.9,
+     "avg_fukugo_han": 6.06
+    },
+    "三色同刻": {
+     "pct": 0.02361,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.0
+    },
+    "三槓子": {
+     "pct": 0.00363,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 11.0
+    },
+    "対々和": {
+     "pct": 2.16151,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 6.33
+    },
+    "三暗刻": {
+     "pct": 1.74374,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.26
+    },
+    "小三元": {
+     "pct": 0.14531,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 7.21
+    },
+    "混老頭": {
+     "pct": 0.06902,
+     "avg_han": 2.0,
+     "avg_fukugo_han": 8.08
+    },
+    "二盃口": {
+     "pct": 0.13078,
+     "avg_han": 3.0,
+     "avg_fukugo_han": 7.64
+    },
+    "純全帯幺九": {
+     "pct": 0.15439,
+     "avg_han": 2.69,
+     "avg_fukugo_han": 5.82
+    },
+    "混一色": {
+     "pct": 8.54797,
+     "avg_han": 2.27,
+     "avg_fukugo_han": 5.7
+    },
+    "清一色": {
+     "pct": 1.2515,
+     "avg_han": 5.52,
+     "avg_fukugo_han": 8.35
+    },
+    "天和": {
+     "pct": 0.00182,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00363,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.05268,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻": {
+     "pct": 0.14168,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "四暗刻単騎": {
+     "pct": 0.02361,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.00545,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "緑一色": {
+     "pct": 0.00363,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00363,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "九蓮宝燈": {
+     "pct": 0.00727,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.14713,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00182,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "ドラ": {
+     "pct": 77.83994,
+     "avg_han": 2.06,
+     "avg_fukugo_han": 5.03
+    },
+    "裏ドラ": {
+     "pct": 19.27017,
+     "avg_han": 1.46,
+     "avg_fukugo_han": 6.0
+    },
+    "赤ドラ": {
+     "pct": 37.90279,
+     "avg_han": 1.11,
+     "avg_fukugo_han": 5.2
+    }
+   }
+  },
+  "0": {
+   "label": "役満/四人",
+   "total_hule": 2934648,
+   "yaku": {
+    "天和": {
+     "pct": 0.00041,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "地和": {
+     "pct": 0.00072,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.0292,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.08
+    },
+    "四暗刻": {
+     "pct": 0.03707,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.01
+    },
+    "四暗刻単騎": {
+     "pct": 0.00501,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "字一色": {
+     "pct": 0.0031,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.29
+    },
+    "緑一色": {
+     "pct": 0.00078,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "清老頭": {
+     "pct": 0.00099,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.45
+    },
+    "九蓮宝燈": {
+     "pct": 0.00051,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.02522,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00037,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00048,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.93
+    },
+    "小四喜": {
+     "pct": 0.00903,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.83
+    }
+   }
+  },
+  "16": {
+   "label": "役満/三人",
+   "total_hule": 2178184,
+   "yaku": {
+    "天和": {
+     "pct": 0.00078,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.76
+    },
+    "地和": {
+     "pct": 0.00106,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大三元": {
+     "pct": 0.08144,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.28
+    },
+    "四暗刻": {
+     "pct": 0.1639,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.05
+    },
+    "四暗刻単騎": {
+     "pct": 0.01928,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.03
+    },
+    "字一色": {
+     "pct": 0.01116,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 16.21
+    },
+    "緑一色": {
+     "pct": 0.00514,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.35
+    },
+    "清老頭": {
+     "pct": 0.0039,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.15
+    },
+    "九蓮宝燈": {
+     "pct": 0.00491,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "純正九蓮宝燈": {
+     "pct": 9e-05,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双": {
+     "pct": 0.19567,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "国士無双１３面": {
+     "pct": 0.00317,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 13.0
+    },
+    "大四喜": {
+     "pct": 0.00028,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 17.33
+    },
+    "小四喜": {
+     "pct": 0.00872,
+     "avg_han": 13.0,
+     "avg_fukugo_han": 14.71
+    }
+   }
+  }
+ }
+}
